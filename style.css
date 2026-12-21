@@ -21,6 +21,7 @@ header.brand { display: flex; align-items: center; gap: 16px; }
 header.brand img { width: 64px; height: 64px; border-radius: 16px; }
 header.brand h1 { margin: 0; font-size: 28px; letter-spacing: 0.04em; }
 header.brand h1 span { color: var(--accent); }
+header.brand .subtitle { margin: 2px 0 0; color: var(--dim); font-size: 16px; letter-spacing: 0.03em; }
 .hero { margin: 28px 0; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); }
 .hero img { display: block; width: 100%; height: auto; }
 .lead { font-size: 20px; color: var(--text); }
