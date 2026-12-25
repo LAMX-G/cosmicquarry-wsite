@@ -9,3 +9,5 @@ The public website for **Cosmic Quarry: Idle Asteroid Miner**, an idle asteroid-
 - Hosted on GitHub Pages (branch `main`, folder `/`): https://lamx-g.github.io/cosmicquarry-wsite/
 
 **At launch:** replace the two "Coming soon on Google Play" buttons in `index.html` (marked with a comment) with a link to https://play.google.com/store/apps/details?id=com.lamxit.cosmicquarry
+
+**After changing `style.css`:** raise the `?v=` number in the stylesheet links (all three HTML files), so browsers don't keep showing an old cached stylesheet.
